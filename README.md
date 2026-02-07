@@ -18,4 +18,4 @@ Soy estudiante de Computación e Informática en Cibertec, enfocado en el desarr
 ### 📫 Conectemos
 - **Email:** daniel.cochachi.pariona@gmail.com
 - **Celular:** +51 992 530 367 
-- ** 2do Github![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white):** (https://github.com/Daniel-Cochachi)
+- ** 2do Github:** (https://github.com/Daniel-Cochachi)
